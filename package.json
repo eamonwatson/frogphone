@@ -1,6 +1,6 @@
 {
   "name": "frogphone",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Turn your phone browser into a LAN webcam.",
   "bin": {
     "frogphone": "./dist/server.js"
@@ -19,7 +19,7 @@
     "typecheck": "tsc --noEmit"
   },
   "keywords": ["webcam", "camera", "lan", "phone"],
-  "author": "",
+  "author": {"name": "eamonwatson", "url": "https://github.com/eamonwatson"},
   "license": "MIT",
   "repository": {
     "type": "git",
